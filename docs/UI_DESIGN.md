@@ -18,6 +18,9 @@ Overview presents the total request count first, followed by anonymous hosts, be
 ## Interaction
 Use 10–12px radii on controls, 16px on inset choices, and 22px on major surfaces. Transitions last 150–280ms; content changes use a small fade, and press feedback is restrained. Respect reduced motion. On narrow screens, a menu opens the complete navigation instead of squeezing nine destinations into a scrolling strip. Forms keep labelled fields and keyboard focus rings. All visual summaries use actual API values.
 
+## Workspace polish — 2 December 2026
+Keep the workspace toolbar visible during long-page scrolling, using a translucent, blurred background that adapts to the current theme. Apply a shared low-contrast border and elevation to key content surfaces, with a small lift on dataset-card hover. Surface hover colours and shadows are theme tokens so the interaction remains legible in both light and dark modes. Respect the global reduced-motion rule for these transitions.
+
 ## Brand mark
 The current sidebar and favicon use one monochrome SVG representing three log entries: frontend/public/logscope.svg. It replaces the earlier blue waveform icon. Navigation symbols retain their category colours independently of the brand mark.
 
