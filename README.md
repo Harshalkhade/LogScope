@@ -6,7 +6,7 @@ Discover patterns. Analyse behaviour. Understand algorithms.
 A local DAA course project for VIT Pune: real access logs → custom sorting → sessions → three independently implemented frequent itemset miners → association rules, navigation, coverage optimization, sampling, and reproducible benchmarks.
 
 ## Project report and documentation
-The [consolidated project report](docs/PROJECT_REPORT.md) and [editable Word report](docs/LogScope_Project_Report.docx) describe the current implementation, algorithmic contributions, real-data results, UI design and limitations. Updated 1 December 2026: 71 backend tests and 13 frontend tests pass. The saved experiment set contains 90 configurations: 86 complete, two exact-search rejections and two operation-limited Apriori runs.
+The [consolidated project report](docs/PROJECT_REPORT.md) and [editable Word report](docs/LogScope_Project_Report.docx) describe the current implementation, algorithmic contributions, real-data results, UI design and limitations. Updated 2 December 2026: 79 backend tests and 19 frontend tests pass. The saved experiment set contains 90 configurations: 86 complete, two exact-search rejections and two operation-limited Apriori runs.
 
 For viva preparation, use the [implementation and viva guide](docs/VIVA_GUIDE.md): Mermaid diagrams, algorithm selection, worked examples, normalization/aggregation and 50 questions with answers.
 
